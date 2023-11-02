@@ -41,14 +41,9 @@
 
 #### 4. Technical Specifications
    - **Technology**:
-       - Leveraging WebGL for rendering the 3D globe.
-       - Implementation using JavaScript for seamless interactivity and data management.
-       - Utilization of libraries like Three.js for immersive 3D visualization.
-       - Data sourced from reputable seismic monitoring institutions (USGS, EMSC, etc.).
-   
-   - **Data Handling**:
-       - Real-time or periodic updates to fetch the latest earthquake data.
-       - Locally stored data to ensure smoother user experience and faster access.
+       -Developed using Unity 3D for creating an immersive 3D environment.
+       -Implementation with C# scripting language for interactivity and functionalities.
+       -Leveraging Unity's rendering capabilities for the 3D globe and earthquake data visualization.
 
 #### 5. Additional Considerations
    - **User Experience**:
