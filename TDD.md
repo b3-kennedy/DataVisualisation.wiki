@@ -2,6 +2,11 @@
 
 #### 1. Introduction
    - Overview: 
+      Our Unity 3D tool is designed to explore historical earthquakes in an interactive way. The 3D globe showcases seismic events through        
+      distinctive red markers, each representing a past earthquake location. Users can freely navigate the globe, rotating it and zooming in for    
+      closer examination. Using sliders, users can filter earthquakes by their magnitude and the specific year they occurred, enabling a more  
+      focused exploration. The tool's user-friendly design ensures easy navigation and learning. It's an engaging way to comprehend the history and 
+      impact of earthquakes.
    - Purpose: 
 
 #### 2. Architecture Overview
