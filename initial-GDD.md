@@ -1,60 +1,52 @@
 
-### Game Design Document: Earthquake Data Visualization Tool
+### Game Design Document: Earthquake Data Visualisation Tool
 
 #### 1. Overview
-   - Title: Seismic Explorer
+   - Title: Earthquake Data Visualisation Tool
    - Concept: An interactive data visualization tool presenting earthquake occurrences across the globe. Users can explore seismic activities over time in an intuitive and immersive interface.
 
 #### 2. Gameplay Features
    - Earth Globe: 
-       - Interactive globe navigation using the left mouse button for rotation.
-       - Seamless zoom in/out using up and down arrow keys.
+       - Rotate the 3D globe using a right-click mouse button.
+       - Zoom in and out using a slider for detailed exploration.
    - Data Representation:
        - Earthquakes marked by red dots on their respective locations.
        - Clicking on a dot displays detailed information about that specific earthquake.
-   - User Interface:
-       - Menu bar for additional functionalities (legend, filters, time range selection).
-       - Information panel to display details about selected earthquake data.
+   - Filtering Options:
+       - Sliders for filtering earthquakes based on magnitude and year.
 
 #### 3. User Interface
    - **Earth Globe View**:
        - Immersive 3D globe showcasing geographical locations.
        - Red dots indicating earthquake occurrences.
        - Controls: 
-           - Left mouse button for smooth rotation.
-           - Up and down arrow keys for subtle zooming.
-       - Legend: 
-           - Key to interpret the magnitude of earthquakes represented by dot size or color.
+           - Right mouse button for smooth rotation.
+           - Slider for subtle zooming.
 
    - **Pop-up Information**:
        - Displayed upon clicking on an earthquake dot.
        - Information displayed: 
-           - Date and time of the earthquake.
-           - Location (latitude and longitude).
-           - Magnitude and depth.
-           - Potentially affected regions.
-       
-   - **Menu Bar**:
-       - Legend: Toggle to reveal/hide earthquake magnitude legend.
-       - Filters: Enable users to fine-tune earthquake data based on magnitude and specific years.
-       - Time Range Selection: Discreet slider for selecting the timeframe to explore seismic activities.
+           - Date.
+           - Location.
+           - Magnitude.
+           - depth.
+           - Alert type of the earthquake.
+           - Whether it caused a tsunami or not.
 
+ 
 #### 4. Technical Specifications
    - **Technology**:
        - Developed using Unity 3D for creating an immersive 3D environment.
        - Implementation with C# scripting language for interactivity and functionalities.
-
-#### 5. Additional Considerations
-   - **User Experience**:
-       - Emphasis on intuitive controls for effortless globe navigation.
-       - Responsive design catering to various devices and screen sizes.
-   - **Accessibility**:
-       - Ensuring clear readability of information and user interface elements.
-       - Providing alternative text or descriptions for visual elements.
+     
+#### 5. Development Workflow
+   - Development Stages: Planning, prototyping, implementation, and testing.
+   - Collaboration and Version Control: Utilizing effective collaboration tools and version control for efficient development.
 
 #### 6. Future Improvements
    - Integration of Augmented Reality (AR) for a more immersive exploration.
+   - More data such as casualties and area affected.
    - Collaborative features allowing sharing of insights or specific earthquake findings on social platforms.
 
 #### 7. Conclusion
-   - The Seismic Explorer is designed to offer users an engaging and educational tool to visualize and comprehend seismic activities across different time frames, presented in an immersive and user-friendly manner.
+   - In a nutshell, this tool is all about making exploring earthquakes fun and interesting. It's like having a globe in your hands where you can check out all the earthquakes that have happened. We wanted to make it easy to use, so anyone can dive in and learn cool stuff about earthquakes. It's like a mini-adventure through earthquake history, right from your computer. The aim is to make learning about earthquakes as fun and exciting as it can be
