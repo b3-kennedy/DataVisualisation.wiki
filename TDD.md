@@ -33,7 +33,19 @@
        - Description of Unity features and libraries utilized for 3D visualization.
 
    - **C# Scripting**:
-       - Explanation of scripts written in C# for interactivity and functionality implementation within Unity.
+       - DataReader.cs - Reads a csv file and parses the data so that it can be used within Unity. This script also handles the logic for instantiating 
+             data points on the globe at the correct latitude and longitude of an earthquake and makes sure these dots have the correct data stored. 
+             Furthermore the variables for the filters are stored here and a static reference to itself is used to make sure the 
+             parameters of these filters can be accessed by every data point.
+       - Data.cs - Used to store the parsed data. The DataReader class uses this class in an array to store all of the data.
+       - DataHolder.cs - Each data point has this script attached. It contains all of the data for that specific data point. Filters are also checked and  
+             applied using this script. Logic for adding information to the popup panels is also handled in this script.
+       - Spin.cs - Takes the users' input and applies it to the globe to rotate it.
+       - ZoomController.cs - Controls the zooming in functions.
+       - PopUp.cs - Contains the logic for showing the popup panels, adding information to them and hiding them when a button is pressed.
+
+
+
 
 #### 6. Development Workflow
    - **Development Stages**:
