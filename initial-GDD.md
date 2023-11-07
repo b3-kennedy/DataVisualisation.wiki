@@ -45,8 +45,16 @@
 
 #### 6. Similar Works
    - [Earthquake 3D Live Feed](http://www.earthquake3d.com/)
+![Screenshot (250)](https://github.com/b3-kennedy/DataVisualisation/assets/27547603/0eed9a11-aaca-4409-bc55-5b0183de3c27)
+
+
+
 
    - [Interactive 3D Earthquake Viewer (interactive-earth.com)](https://www.interactive-earth.com/earthquakes)
+![Screenshot (249)](https://github.com/b3-kennedy/DataVisualisation/assets/27547603/754104a1-a94e-4b08-99fd-4d93d0829324)
+
+
+
 
 #### 7. Future Improvements
    - Integration of Augmented Reality (AR) for a more immersive exploration.
