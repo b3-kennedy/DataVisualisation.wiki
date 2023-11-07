@@ -43,10 +43,15 @@
    - Development Stages: Planning, prototyping, implementation, and testing.
    - Collaboration and Version Control: Utilizing effective collaboration tools and version control for efficient development.
 
-#### 6. Future Improvements
+#### 6. Similar Works
+   - [Earthquake 3D Live Feed](http://www.earthquake3d.com/)
+
+   - [Interactive 3D Earthquake Viewer (interactive-earth.com)](https://www.interactive-earth.com/earthquakes)
+
+#### 7. Future Improvements
    - Integration of Augmented Reality (AR) for a more immersive exploration.
    - More data such as casualties and area affected.
    - Collaborative features allowing sharing of insights or specific earthquake findings on social platforms.
 
-#### 7. Conclusion
+#### 8. Conclusion
    - In a nutshell, this tool is all about making exploring earthquakes fun and interesting. It's like having a globe in your hands where you can check out all the earthquakes that have happened. We wanted to make it easy to use, so anyone can dive in and learn cool stuff about earthquakes. It's like a mini-adventure through earthquake history, right from your computer. The aim is to make learning about earthquakes as fun and exciting as it can be
